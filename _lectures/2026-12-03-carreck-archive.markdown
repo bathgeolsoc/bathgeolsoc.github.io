@@ -3,7 +3,7 @@ layout: lecture
 title:  "Carreck Photographic Archive: exploring the life and times of the Geologists' Association"
 speaker: "Dr Jonathan Larwood (Principle Geodiversity Advisor - Natural England)"
 date:   '2026-12-03 19:30:00'
-visitor_cost: 'Book via Eventbrite to access on Zoom'
+visitor_cost: '<a href="https://www.eventbrite.co.uk/e/exploring-the-life-and-times-of-the-geologists-association-tickets-2004478861233">Book via Eventbrite</a> to access on Zoom'
 location: 'Virtual Talk via Zoom'
 background_image: '/assets/Carreck-Archive-GA-photos.jpg'
 ---
