@@ -29,6 +29,8 @@ title: Journal No. 44, 2026 Out Now!
   <li>The Journal<span class="contents-page-number">Pg. 78</span></li>
 </ol>
 
+<p>Not a member yet? <a href="/membership.html">Become a member of the Bath Geological Society</a> to read the full journal.</p>
+
 <hr>
 <h3>The Journal of the Bath Geological Society</h3>
 The Purpose of the Journal is to record the activities of the Bath Geological Society. It may include, but is not limited to the following: Chairman’s report for the year, record of the meetings held, list of members including committee, officers of the Society and obituaries. Illustrated articles of geological interest written by members.

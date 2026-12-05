@@ -1,0 +1,9 @@
+---
+layout: lecture
+title:  "Geology from 30,000ft / French Polynesia - hotspot chains in the South Pacific, reefs and volcanoes"
+speaker: "Graham Hickman and Maurice Tucker "
+date:   '2027-01-07 19:30:00'
+visitor_cost: 'Book via Eventbrite to access on Zoom'
+location: 'Virtual Talk via Zoom'
+---
+TBC
