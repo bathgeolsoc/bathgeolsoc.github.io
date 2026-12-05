@@ -29,6 +29,8 @@ title: Journal No. 44, 2026 Out Now!
   <li>The Journal<span class="contents-page-number">Pg. 78</span></li>
 </ol>
 
+<hr>
+
 <p>Not a member yet? <a href="/membership.html">Become a member of the Bath Geological Society</a> to read the full journal.</p>
 
 <hr>

@@ -15,7 +15,7 @@ height: 360px;
 <input style="margin: 16px; text-align: center;font-size: 1.2em;padding: 10px; margin-bottom: 6px;" id="password" type="password" placeholder="password" /> <br />
 <div id="loginbutton" class="standard-button" type="button">Log In</div>
 <p id="wrongPassword" style="display: none">wrong password</p>
-<a href="/membership.html" class="standard-button">Register</a>
+<a href="/membership.html" class="standard-button">Join the Society to Get Access</a>
 <br>
 <p>If you are a current member and have forgotten your password, please email <a href="mailto:webmaster@bathgeolsoc.org.uk">webmaster@bathgeolsoc.org.uk</a> to get a reminder.</p>
 </div>
